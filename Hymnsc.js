@@ -2103,7 +2103,7 @@ const hymns_cn = [
         content: [
           { cn: "我到大陆、海岛，传扬得救真道，罪中男、女、老、少都有极大苦恼；", py: "wǒ dào dà lù、 hǎi dǎo, chuán yáng dé jiù zhēn dào, zuì zhōng nán、 nǚ、 lǎo、 shǎo dōu yǒu jí dà kǔ nǎo;" },
           { cn: "应当灵巧、驯良，快去寻找迷羊，保惠师已经到。", py: "yīng dāng líng qiǎo、 xùn liáng, kuài qù xún zhǎo mí yáng, bǎo huì shī yǐ jīng dào。" },
-          { cn: "保惠师已经到，保惠师已经到，圣灵真是至宝，世上无处可找。最好信息去报，最好信息去报，保惠师已经到。", py: " bǎo huì shī yǐ jīng dào, bǎo huì shī yǐ jīng dào, shèng líng zhēn shì zhì bǎo, shì shàng wú chù kě zhǎo。zuì hǎo xìn xī qù bào, zuì hǎo xìn xī qù bào, bǎo huì shī yǐ jīng dào。" }
+          { cn: "保惠师已经到，保惠师已经到，圣灵真是至宝，世上无处可找。最好信息去报，最好信息去报，保惠师已经到。", py: " bǎo huì shī yǐ jīng dào, bǎo huì shī yǐ jīng dào, shèng líng zhēn shì zhì bǎo, shì shàng wú chù kě zhǎo。 zuì hǎo xìn xī qù bào, zuì hǎo xìn xī qù bào, bǎo huì shī yǐ jīng dào。" }
         ]
       },
       {
@@ -6405,48 +6405,7 @@ const hymns_cn = [
       }
     ]
   },
-  {
-    id: 58,
-    title: "耶稣领我",
-    sections: [
-      {
-        verse: 1,
-        content: [
-          { cn: "耶稣领我，我不孤单，蒙主引导，心中平安；", py: "yē sū lǐng wǒ, wǒ bù gū dān, méng zhǔ yǐn dǎo, xīn zhōng píng ān;" },
-          { cn: "无论日夜、起居、工作，有主耶稣时常领我。", py: "wú lùn rì yè, qǐ jū, gōng zuò, yǒu zhǔ yē sū shí cháng lǐng wǒ。" },
-          { cn: "耶稣领我，日日领我，耶稣恩主亲手领我；", py: "yē sū lǐng wǒ, rì rì lǐng wǒ, yē sū ēn zhǔ qīn shǒu lǐng wǒ;" },
-          { cn: "我愿忠心做主门徒，因主施恩亲手领我。", py: "wǒ yuàn zhōng xīn zuò zhǔ mén tú, yīn zhǔ shī ēn qīn shǒu lǐng wǒ。" }
-        ]
-      },
-      {
-        verse: 2,
-        content: [
-          { cn: "有时遭遇困苦、忧伤，有时大得快乐、欢畅；", py: "yǒu shí zāo yù kùn kǔ, yōu shāng, yǒu shí dà dé kuài lè, huān chàng;" },
-          { cn: "似海翻腾，如山稳妥，或危，或安，耶稣领我。", py: "sì hǎi fān téng, rú shān wěn tuǒ, huò wēi, huò ān, yē sū lǐng wǒ。" },
-          { cn: "耶稣领我，日日领我，耶稣恩主亲手领我；", py: "yē sū lǐng wǒ, rì rì lǐng wǒ, yē sū ēn zhǔ qīn shǒu lǐng wǒ;" },
-          { cn: "我愿忠心做主门徒，因主施恩亲手领我。", py: "wǒ yuàn zhōng xīn zuò zhǔ mén tú, yīn zhǔ shī ēn qīn shǒu lǐng wǒ。" }
-        ]
-      },
-      {
-        verse: 3,
-        content: [
-          { cn: "愿拉主手同走一生，从这地步直到天城；", py: "yuàn lā zhǔ shǒu tóng zǒu yī shēng, cóng zhè dì bù zhí dào tiān chéng;" },
-          { cn: "遇苦、见福、两般皆可，因主耶稣圣手领我。", py: "yù kǔ, jiàn fú, liǎng bān jiē kě, yīn zhǔ yē sū shèng shǒu lǐng wǒ。" },
-          { cn: "耶稣领我，日日领我，耶稣恩主亲手领我；", py: "yē sū lǐng wǒ, rì rì lǐng wǒ, yē sū ēn zhǔ qīn shǒu lǐng wǒ;" },
-          { cn: "我愿忠心做主门徒，因主施恩亲手领我。", py: "wǒ yuàn zhōng xīn zuò zhǔ mén tú, yīn zhǔ shī ēn qīn shǒu lǐng wǒ。" }
-        ]
-      },
-      {
-        verse: 4,
-        content: [
-          { cn: "到时行完一世路程，内恶外敌我全得赢；", py: "dào shí xíng wán yī shì lù chéng, nèi è wài dí wǒ quán dé yíng;" },
-          { cn: "公义冠冕为我存留，独赖耶稣至终领我。", py: "gōng yì guàn miǎn wèi wǒ cún liú, dú lài yē sū zhì zhōng lǐng wǒ。" },
-          { cn: "耶稣领我，日日领我，耶稣恩主亲手领我；", py: "yē sū lǐng wǒ, rì rì lǐng wǒ, yē sū ēn zhǔ qīn shǒu lǐng wǒ;" },
-          { cn: "我愿忠心做主门徒，因主施恩亲手领我。", py: "wǒ yuàn zhōng xīn zuò zhǔ mén tú, yīn zhǔ shī ēn qīn shǒu lǐng wǒ。" }
-        ]
-      }
-    ]
-  },
+  
   {
     id: 59,
     title: "求主引导",
